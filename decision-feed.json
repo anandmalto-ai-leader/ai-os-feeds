@@ -36,3 +36,147 @@
         "entity_id": "CONV-77891"
       },
       "recommendation": {
+        "what": "Reply required to pricing question"
+      },
+      "delivery": {
+        "human_required": true
+      }
+    },
+    {
+      "decision_id": "DEC-003",
+      "decision_type": "signal",
+      "confidence": 0.76,
+      "urgency": "low",
+      "expires_at": "2026-01-24T00:00:00Z",
+      "subject": {
+        "entity_type": "contact",
+        "entity_id": "CONTACT-44521"
+      },
+      "recommendation": {
+        "what": "Contact engagement warming over time"
+      },
+      "delivery": {
+        "human_required": false
+      }
+    },
+    {
+      "decision_id": "DEC-004",
+      "decision_type": "action",
+      "confidence": 0.91,
+      "urgency": "high",
+      "expires_at": "2026-01-19T14:00:00Z",
+      "subject": {
+        "entity_type": "contact",
+        "entity_id": "CONTACT-88912"
+      },
+      "recommendation": {
+        "what": "Follow-up call due today"
+      },
+      "delivery": {
+        "human_required": true
+      }
+    },
+    {
+      "decision_id": "DEC-005",
+      "decision_type": "signal",
+      "confidence": 0.81,
+      "urgency": "medium",
+      "expires_at": "2026-01-23T00:00:00Z",
+      "subject": {
+        "entity_type": "property",
+        "entity_id": "PROPERTY-77201"
+      },
+      "recommendation": {
+        "what": "Low inventory detected in this micro-market"
+      },
+      "delivery": {
+        "human_required": false
+      }
+    },
+    {
+      "decision_id": "DEC-006",
+      "decision_type": "action",
+      "confidence": 0.95,
+      "urgency": "high",
+      "expires_at": "2026-01-19T12:00:00Z",
+      "subject": {
+        "entity_type": "conversation",
+        "entity_id": "CONV-99211"
+      },
+      "recommendation": {
+        "what": "Human handoff requested from AI conversation"
+      },
+      "delivery": {
+        "human_required": true
+      }
+    },
+    {
+      "decision_id": "DEC-007",
+      "decision_type": "signal",
+      "confidence": 0.73,
+      "urgency": "low",
+      "expires_at": "2026-01-26T00:00:00Z",
+      "subject": {
+        "entity_type": "contact",
+        "entity_id": "CONTACT-55319"
+      },
+      "recommendation": {
+        "what": "Possible buyer intent detected from browsing behavior"
+      },
+      "delivery": {
+        "human_required": false
+      }
+    },
+    {
+      "decision_id": "DEC-008",
+      "decision_type": "action",
+      "confidence": 0.90,
+      "urgency": "medium",
+      "expires_at": "2026-01-20T10:00:00Z",
+      "subject": {
+        "entity_type": "contact",
+        "entity_id": "CONTACT-66420"
+      },
+      "recommendation": {
+        "what": "Send appointment confirmation"
+      },
+      "delivery": {
+        "human_required": true
+      }
+    },
+    {
+      "decision_id": "DEC-009",
+      "decision_type": "signal",
+      "confidence": 0.79,
+      "urgency": "medium",
+      "expires_at": "2026-01-22T00:00:00Z",
+      "subject": {
+        "entity_type": "market",
+        "entity_id": "MARKET-GURGAON"
+      },
+      "recommendation": {
+        "what": "Market activity accelerating in Gurgaon"
+      },
+      "delivery": {
+        "human_required": false
+      }
+    },
+    {
+      "decision_id": "DEC-010",
+      "decision_type": "action",
+      "confidence": 0.94,
+      "urgency": "high",
+      "expires_at": "2026-01-19T16:30:00Z",
+      "subject": {
+        "entity_type": "contact",
+        "entity_id": "CONTACT-99831"
+      },
+      "recommendation": {
+        "what": "Respond to inbound WhatsApp message"
+      },
+      "delivery": {
+        "human_required": true
+      }
+    }
+  ]
+}
