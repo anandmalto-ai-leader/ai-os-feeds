@@ -3,7 +3,7 @@
     "name": "AI OS Decision Feed",
     "layer": "recommendation_engine",
     "version": "1.0",
-    "generated_at": "2026-01-18T21:00:00Z",
+    "generated_at": "2026-01-18T22:30:00Z",
     "refresh_policy": "continuous",
     "precision_mode": "conservative"
   },
@@ -19,26 +19,20 @@
         "entity_id": "CONTACT-10234"
       },
       "recommendation": {
-        "what": "Potential seller activity emerging",
-        "why_now": "Recent ownership tenure + market price acceleration",
-        "explanation": "Signals indicate increasing likelihood of seller intent, but no immediate action required."
+        "what": "Potential seller activity emerging"
       },
       "delivery": {
-        "surfaces": ["copilot"],
         "human_required": false
-      },
-      "system_trace": {
-        "inputs_considered": [
-          "property_market_signal",
-          "ownership_duration",
-          "inactivity_window"
-        ],
-        "suppression_logic": "No higher-priority actions exist",
-        "confidence_drivers": [
-          "market_velocity",
-          "ownership_age"
-        ]
       }
-    }
-  ]
-}
+    },
+    {
+      "decision_id": "DEC-002",
+      "decision_type": "action",
+      "confidence": 0.93,
+      "urgency": "high",
+      "expires_at": "2026-01-19T18:00:00Z",
+      "subject": {
+        "entity_type": "conversation",
+        "entity_id": "CONV-77891"
+      },
+      "recommendation": {
